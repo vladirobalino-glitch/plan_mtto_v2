@@ -1,0 +1,29 @@
+name: Compilar Dashboard Mantenimiento (.exe)
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Descargar el codigo del repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar PyInstaller
+        run: pip install pyinstaller
+
+      - name: Compilar el .exe
+        run: pyinstaller --onefile --windowed --name DashboardMantenimiento --add-data "lookups.json;." app_gui.py
+
+      - name: Publicar el .exe como descargable
+        uses: actions/upload-artifact@v4
+        with:
+          name: DashboardMantenimiento
+          path: dist/DashboardMantenimiento.exe
