@@ -1,0 +1,15 @@
+{
+  "_instrucciones": "Copia este archivo como config_correo.json (NO subas ese archivo a GitHub ni lo compartas, tiene tu contrasena). Llena los datos de tu servidor de correo.",
+  "_ejemplo_gmail": "smtp_host: smtp.gmail.com, smtp_port: 587, usar_tls: true. La contrasena debe ser una 'contrasena de aplicacion' de Google, no tu contrasena normal.",
+  "_ejemplo_outlook_office365": "smtp_host: smtp.office365.com, smtp_port: 587, usar_tls: true.",
+  "smtp_host": "smtp.office365.com",
+  "smtp_port": 587,
+  "usar_tls": true,
+  "usuario": "tu_correo@tuempresa.com",
+  "contrasena": "PON-AQUI-TU-CONTRASENA-O-CONTRASENA-DE-APLICACION",
+  "remitente": "tu_correo@tuempresa.com",
+  "destinatarios": [
+    "jefe@tuempresa.com",
+    "supervisor@tuempresa.com"
+  ]
+}

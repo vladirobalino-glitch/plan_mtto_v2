@@ -1,0 +1,19 @@
+{
+  "_instrucciones": "Copia este archivo, renombralo si quieres, y llena las HH REALMENTE DISPONIBLES (dotacion x horas x dias) de cada especialidad para cada semana. Usa el mismo codigo de semana que aparece en la columna Revision de tu IW37N (ej. 2026WK37). Las especialidades validas son: MEC, ELE, CNF, LIF, LUB, EXT. Si una especialidad no aplica esa semana, simplemente no la incluyas (se mostrara 'Sin datos').",
+  "2026WK36": {
+    "MEC": 1110,
+    "ELE": 660,
+    "CNF": 60,
+    "LIF": 100,
+    "LUB": 60,
+    "EXT": 1200
+  },
+  "2026WK37": {
+    "MEC": 1110,
+    "ELE": 660,
+    "CNF": 60,
+    "LIF": 100,
+    "LUB": 60,
+    "EXT": 1200
+  }
+}

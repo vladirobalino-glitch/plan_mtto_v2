@@ -1,0 +1,2542 @@
+{
+  "table7": [
+    {
+      "wbs": "0000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "0100",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1100",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1111",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1112",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1113",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1114",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1115",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1116",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1117",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1118",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1119",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1120",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1140",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1150",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1160",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1200",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1210",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1211",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1212",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1213",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1214",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1215",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1218",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1220",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1250",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1251",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1260",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1270",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1271",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1280",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1300",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1316",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1317",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1318",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1319",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1320",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1321",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1322",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1330",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1331",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1332",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1340",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1350",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1360",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1370",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1380",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1381",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1382",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1400",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1410",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1411",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1412",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1421",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1422",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1428",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1450",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1460",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1480",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1481",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1482",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1483",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1484",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1485",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1486",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1600",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Laboratorio"
+    },
+    {
+      "wbs": "1610",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Laboratorio"
+    },
+    {
+      "wbs": "1611",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Laboratorio"
+    },
+    {
+      "wbs": "1612",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Laboratorio"
+    },
+    {
+      "wbs": "1613",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Laboratorio"
+    },
+    {
+      "wbs": "1700",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1710",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1730",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1750",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1800",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1810",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1815",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1820",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1830",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1840",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1850",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1860",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "1861",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2000",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2100",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2110",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2111",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2112",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2115",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2120",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2125",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Linea Alta Tension"
+    },
+    {
+      "wbs": "2200",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2300",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2310",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2320",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2330",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2350",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2355",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2370",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2390",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico"
+    },
+    {
+      "wbs": "2400",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico Mina"
+    },
+    {
+      "wbs": "2410",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico Mina"
+    },
+    {
+      "wbs": "2412",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico Mina"
+    },
+    {
+      "wbs": "2415",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Cuarto Electrico Mina"
+    },
+    {
+      "wbs": "2500",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2510",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2600",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2610",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "Cuarto Electrico Mina"
+    },
+    {
+      "wbs": "2620",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2630",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2800",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2810",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2815",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2820",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2830",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2840",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2870",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2871",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2880",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2885",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "2900",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Gen. Electrica"
+    },
+    {
+      "wbs": "2920",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Gen. Electrica"
+    },
+    {
+      "wbs": "2930",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Gen. Electrica"
+    },
+    {
+      "wbs": "2940",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Gen. Electrica"
+    },
+    {
+      "wbs": "3000",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3200",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3224",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3240",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3300",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3310",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3320",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3325",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3330",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3340",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3350",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3400",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3410",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3431",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3440",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3441",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3442",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3450",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3460",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3500",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Sistema Contraincendios"
+    },
+    {
+      "wbs": "3510",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Sistema Contraincendios"
+    },
+    {
+      "wbs": "3520",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Sistema Contraincendios"
+    },
+    {
+      "wbs": "3530",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Sistema Contraincendios"
+    },
+    {
+      "wbs": "3600",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3610",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3611",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3612",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3620",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3640",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3641",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3700",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3710",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3720",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3750",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3751",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3760",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3800",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3801",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3810",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3811",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3817",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3820",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3830",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3840",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3850",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3860",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3861",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3862",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3870",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3880",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "3900",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "3910",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "3920",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4100",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4110",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4200",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4210",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4300",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4600",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4610",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4620",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4700",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4710",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4711",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4720",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4730",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4740",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "4800",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "4810",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "4830",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "4840",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "4850",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "5000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5100",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "A&R"
+    },
+    {
+      "wbs": "5110",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5115",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5120",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5130",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5138",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5140",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5150",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5151",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5152",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5160",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5161",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5170",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5200",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5210",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5220",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5230",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5231",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5240",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5300",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5310",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5400",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "P. Hormigon"
+    },
+    {
+      "wbs": "5410",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "P. Hormigon"
+    },
+    {
+      "wbs": "5420",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "P. Hormigon"
+    },
+    {
+      "wbs": "5430",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "P. Hormigon"
+    },
+    {
+      "wbs": "5500",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5510",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5511",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5512",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5520",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5530",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5540",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5550",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5560",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "5900",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "General"
+    },
+    {
+      "wbs": "5910",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "Filtrado"
+    },
+    {
+      "wbs": "5912",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "Mezclado"
+    },
+    {
+      "wbs": "5920",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "Pasta"
+    },
+    {
+      "wbs": "5930",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6000",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "General"
+    },
+    {
+      "wbs": "6100",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "6110",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "6120",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "6130",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "6140",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "6150",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Trituracion"
+    },
+    {
+      "wbs": "6200",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Molienda"
+    },
+    {
+      "wbs": "6210",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Molienda"
+    },
+    {
+      "wbs": "6220",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Molienda"
+    },
+    {
+      "wbs": "6230",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Gravimetria"
+    },
+    {
+      "wbs": "6240",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Molienda"
+    },
+    {
+      "wbs": "6250",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Molienda"
+    },
+    {
+      "wbs": "6260",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ILR"
+    },
+    {
+      "wbs": "6270",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Molienda"
+    },
+    {
+      "wbs": "6300",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Flotacion"
+    },
+    {
+      "wbs": "6310",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Flotacion"
+    },
+    {
+      "wbs": "6320",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Re-molienda"
+    },
+    {
+      "wbs": "6360",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "6370",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "6380",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Reactivos."
+    },
+    {
+      "wbs": "6390",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Flo. Jam."
+    },
+    {
+      "wbs": "6400",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Pre- Leach"
+    },
+    {
+      "wbs": "6410",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Pre- Leach"
+    },
+    {
+      "wbs": "6420",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "CIL"
+    },
+    {
+      "wbs": "6460",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Concentrado"
+    },
+    {
+      "wbs": "6470",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Concentrado"
+    },
+    {
+      "wbs": "6500",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ADR"
+    },
+    {
+      "wbs": "6510",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ADR"
+    },
+    {
+      "wbs": "6520",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ADR"
+    },
+    {
+      "wbs": "6530",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ADR"
+    },
+    {
+      "wbs": "6540",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ADR"
+    },
+    {
+      "wbs": "6550",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "ADR"
+    },
+    {
+      "wbs": "6600",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Refineria."
+    },
+    {
+      "wbs": "6610",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Refineria."
+    },
+    {
+      "wbs": "6620",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Refineria."
+    },
+    {
+      "wbs": "6630",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Refineria."
+    },
+    {
+      "wbs": "6700",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Relaves."
+    },
+    {
+      "wbs": "6720",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Relaves."
+    },
+    {
+      "wbs": "6730",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Relaves."
+    },
+    {
+      "wbs": "6800",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6810",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6820",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6830",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6840",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6850",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6851",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6860",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6865",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6870",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6880",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6890",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Servicios"
+    },
+    {
+      "wbs": "6900",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": null
+    },
+    {
+      "wbs": "6911",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": null
+    },
+    {
+      "wbs": "6912",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "Taller"
+    },
+    {
+      "wbs": "6913",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": "CIL"
+    },
+    {
+      "wbs": "6914",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": null
+    },
+    {
+      "wbs": "6915",
+      "planta": "Procesos",
+      "grupo": 300,
+      "dim": null
+    },
+    {
+      "wbs": "7000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7100",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7110",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7130",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7150",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7160",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7170",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7200",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7210",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7211",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7218",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7220",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7221",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7230",
+      "planta": "Pasta",
+      "grupo": 600,
+      "dim": "P. Hormigon"
+    },
+    {
+      "wbs": "7250",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7260",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7270",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7280",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7290",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7291",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7292",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7293",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7294",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7295",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7296",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7297",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7400",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7410",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7500",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7510",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "7520",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8100",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8110",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8120",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8125",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8130",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8140",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8145",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8150",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8155",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8160",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8170",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8180",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8190",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8200",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8210",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8211",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8212",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8213",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8220",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8230",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8300",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8320",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8321",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8330",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8340",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8350",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8360",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8400",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "8410",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9000",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9100",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9110",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9120",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9130",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9170",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9171",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9180",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9500",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9550",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9560",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9561",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9562",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9590",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9600",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9610",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9620",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9650",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9900",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9910",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9920",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9930",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    },
+    {
+      "wbs": "9990",
+      "planta": null,
+      "grupo": null,
+      "dim": null
+    }
+  ],
+  "table3": [
+    {
+      "gr_sap": "PR7-CMTK",
+      "especialidad": "CNF"
+    },
+    {
+      "gr_sap": "PR13-CBM",
+      "especialidad": "CNF"
+    },
+    {
+      "gr_sap": "PR2-ELEC",
+      "especialidad": "ELE"
+    },
+    {
+      "gr_sap": "PR8-EXTE",
+      "especialidad": "EXT"
+    },
+    {
+      "gr_sap": "PR1-TECH",
+      "especialidad": "MEC"
+    },
+    {
+      "gr_sap": "PR5-HLPR",
+      "especialidad": "MEC"
+    },
+    {
+      "gr_sap": "PR6-HLPR",
+      "especialidad": "LUB"
+    },
+    {
+      "gr_sap": "PR10-LIF",
+      "especialidad": "LIF"
+    },
+    {
+      "gr_sap": "PR9-FITT",
+      "especialidad": "MEC"
+    },
+    {
+      "gr_sap": "PR11-LIF",
+      "especialidad": "LIF"
+    },
+    {
+      "gr_sap": "PR4-WELD",
+      "especialidad": "MEC"
+    }
+  ],
+  "table2": [
+    {
+      "code": "110",
+      "tipo_actividad": "REPAIRS"
+    },
+    {
+      "code": "120",
+      "tipo_actividad": "TROUBLESHOOTING"
+    },
+    {
+      "code": "130",
+      "tipo_actividad": "MINOR MAINTENANCE"
+    },
+    {
+      "code": "140",
+      "tipo_actividad": "WARRANTY"
+    },
+    {
+      "code": "160",
+      "tipo_actividad": "ENVIRONMENTAL"
+    },
+    {
+      "code": "170",
+      "tipo_actividad": "SAFETY"
+    },
+    {
+      "code": "180",
+      "tipo_actividad": "GOVERNMENT/REGULATORY"
+    },
+    {
+      "code": "200",
+      "tipo_actividad": "PREVENTIVE MAINTENANCE"
+    },
+    {
+      "code": "210",
+      "tipo_actividad": "INSPECTION"
+    },
+    {
+      "code": "220",
+      "tipo_actividad": "LUBRICATION"
+    },
+    {
+      "code": "230",
+      "tipo_actividad": "SHUTDOWN"
+    },
+    {
+      "code": "300",
+      "tipo_actividad": "MEASUREMENTS"
+    },
+    {
+      "code": "310",
+      "tipo_actividad": "INFRA-RED INSPECTION"
+    },
+    {
+      "code": "320",
+      "tipo_actividad": "TESTING"
+    },
+    {
+      "code": "330",
+      "tipo_actividad": "VIBRATION ANALYSIS"
+    },
+    {
+      "code": "340",
+      "tipo_actividad": "COMPONENT CHANGE"
+    },
+    {
+      "code": "350",
+      "tipo_actividad": "OIL ANALISYS"
+    },
+    {
+      "code": "360",
+      "tipo_actividad": "TIRES REPLACEMENT"
+    },
+    {
+      "code": "370",
+      "tipo_actividad": "MINOR COMPONENT CHANGE"
+    },
+    {
+      "code": "400",
+      "tipo_actividad": "OVERHAUL"
+    },
+    {
+      "code": "410",
+      "tipo_actividad": "DISMANTLEMENT"
+    },
+    {
+      "code": "420",
+      "tipo_actividad": "FABRICATION"
+    },
+    {
+      "code": "430",
+      "tipo_actividad": "INSTALLATION"
+    },
+    {
+      "code": "440",
+      "tipo_actividad": "MODIFICATION & IMPROVEMENTS"
+    },
+    {
+      "code": "450",
+      "tipo_actividad": "NDT"
+    },
+    {
+      "code": "460",
+      "tipo_actividad": "ACOUSTIC ULTRASONIC"
+    },
+    {
+      "code": "600",
+      "tipo_actividad": "ADMINISTRATIVE"
+    },
+    {
+      "code": "610",
+      "tipo_actividad": "MEETINGS"
+    },
+    {
+      "code": "620",
+      "tipo_actividad": "TRAINING"
+    },
+    {
+      "code": "630",
+      "tipo_actividad": "WORKSHOP ACTIVITIES"
+    },
+    {
+      "code": "640",
+      "tipo_actividad": "FUEL&LUBE SERVICES"
+    },
+    {
+      "code": "650",
+      "tipo_actividad": "LOSS TIME"
+    },
+    {
+      "code": "660",
+      "tipo_actividad": "GENERAL SUPPORT SERVICES"
+    },
+    {
+      "code": "670",
+      "tipo_actividad": "REDO"
+    },
+    {
+      "code": "680",
+      "tipo_actividad": "OPERATIONAL FAILURE"
+    },
+    {
+      "code": "700",
+      "tipo_actividad": "IMPROVEMENT PROJECT"
+    },
+    {
+      "code": "701",
+      "tipo_actividad": "REENGINEERING IN EQUIPMENT"
+    },
+    {
+      "code": "702",
+      "tipo_actividad": "CAMPAIGNS"
+    },
+    {
+      "code": "703",
+      "tipo_actividad": "COST IMPROVEMENT"
+    },
+    {
+      "code": "190",
+      "tipo_actividad": "OTHERS"
+    }
+  ],
+  "order_map": [
+    {
+      "plan_label": "Plan 52 Semanas",
+      "order_type": "PM02",
+      "extra": null,
+      "comment": "TYPE"
+    },
+    {
+      "plan_label": "Backlog",
+      "order_type": "PM01",
+      "extra": "REP",
+      "comment": "USER STATUS"
+    },
+    {
+      "plan_label": "Correctivo programado",
+      "order_type": "PM01",
+      "extra": null,
+      "comment": "XXXX"
+    },
+    {
+      "plan_label": "Predictivo",
+      "order_type": "PM01",
+      "extra": "CBM",
+      "comment": "DESCRIP"
+    },
+    {
+      "plan_label": "Plan Confiabilidad",
+      "order_type": "PM07",
+      "extra": null,
+      "comment": "TYPE"
+    },
+    {
+      "plan_label": "Proyectos",
+      "order_type": "PM03",
+      "extra": null,
+      "comment": "TYPE"
+    },
+    {
+      "plan_label": "Act varias PM05",
+      "order_type": "PM05",
+      "extra": null,
+      "comment": null
+    },
+    {
+      "plan_label": "Varios",
+      "order_type": null,
+      "extra": null,
+      "comment": null
+    }
+  ]
+}
